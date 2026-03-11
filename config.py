@@ -1,0 +1,3 @@
+TOKEN = ""
+CHANNEL_USERNAME = -1002057944992
+CHANNEL_LINK = "https://t.me/Musharrafme"
